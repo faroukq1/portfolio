@@ -1,0 +1,18 @@
+export const stack: readonly string[] = [
+  "React",
+  "Next.js",
+  "TypeScript",
+  "React Native",
+  "Node.js",
+  "Express",
+  "PostgreSQL",
+  "MongoDB",
+  "Supabase",
+  "Tailwind CSS",
+  "Redux",
+  "Socket.IO",
+  "Docker",
+  "Git",
+  "Vercel",
+  "Nginx",
+] as const;
